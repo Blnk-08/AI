@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameTech Pro - Premium Gaming Phones & Laptops</title>
+    <meta name="description" content="Premium gaming phones and laptops with next-gen performance. Shop the latest gaming devices with cutting-edge technology.">
+    
+    <!-- Preload critical fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Audiowide&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Skip Navigation Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <!-- Logo -->
+            <div class="nav__logo">
+                <a href="#" aria-label="GameTech Pro Homepage">
+                    <span class="logo__text">GameTech<span class="logo__accent">Pro</span></span>
+                </a>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <input type="checkbox" id="nav-toggle" class="nav__toggle" aria-label="Toggle navigation menu">
+            <label for="nav-toggle" class="nav__toggle-label">
+                <span class="nav__hamburger"></span>
+            </label>
+            
+            <!-- Navigation Menu -->
+            <ul class="nav__menu" role="menubar">
+                <li class="nav__item" role="none">
+                    <a href="#home" class="nav__link" role="menuitem">Home</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#products" class="nav__link" role="menuitem">Products</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#specs" class="nav__link" role="menuitem">Specs</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#reviews" class="nav__link" role="menuitem">Reviews</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#contact" class="nav__link" role="menuitem">Contact</a>
+                </li>
+            </ul>
+            
+            <!-- Action Icons -->
+            <div class="nav__actions">
+                <button class="nav__icon" aria-label="Search products" type="button">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                    </svg>
+                </button>
+                <button class="nav__icon" aria-label="Shopping cart" type="button">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12L8.1 13h7.45c.75 0 1.41-.41 1.75-1.03L21.7 4H5.21l-.94-2H1zm16 16c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero" aria-labelledby="hero-title">
+            <div class="hero__content">
+                <h1 id="hero-title" class="hero__title">Next-Gen Gaming Power</h1>
+                <p class="hero__subtitle">Unleash your potential with cutting-edge gaming devices</p>
+                <div class="hero__actions">
+                    <a href="#products" class="btn btn--primary">Shop Phones</a>
+                    <a href="#products" class="btn btn--secondary">Shop Laptops</a>
+                </div>
+            </div>
+            <div class="hero__overlay"></div>
+        </section>
+        
+        <!-- Products Section -->
+        <section id="products" class="products" aria-labelledby="products-title">
+            <div class="container">
+                <h2 id="products-title" class="section__title">Premium Gaming Arsenal</h2>
+                
+                <!-- Gaming Phones -->
+                <div class="products__category">
+                    <h3 class="products__category-title">Gaming Phones</h3>
+                    <div class="products__grid">
+                        <article class="product-card">
+                            <div class="product-card__image">
+                                <img src="https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&cs=tinysrgb&w=400" alt="GameTech Phoenix Pro gaming phone">
+                                <span class="product-card__badge product-card__badge--new">New</span>
+                            </div>
+                            <div class="product-card__content">
+                                <h4 class="product-card__title">GameTech Phoenix Pro</h4>
+                                <p class="product-card__price">$1,299</p>
+                                <button class="btn btn--card" type="button">Add to Cart</button>
+                            </div>
+                        </article>
+                        
+                        <article class="product-card">
+                            <div class="product-card__image">
+                                <img src="https://images.pexels.com/photos/788946/pexels-photo-788946.jpeg?auto=compress&cs=tinysrgb&w=400" alt="GameTech Viper X gaming phone">
+                                <span class="product-card__badge product-card__badge--hot">Hot</span>
+                            </div>
+                            <div class="product-card__content">
+                                <h4 class="product-card__title">GameTech Viper X</h4>
+                                <p class="product-card__price">$999</p>
+                                <button class="btn btn--card" type="button">Add to Cart</button>
+                            </div>
+                        </article>
+                        
+                        <article class="product-card">
+                            <div class="product-card__image">
+                                <img src="https://images.pexels.com/photos/1275229/pexels-photo-1275229.jpeg?auto=compress&cs=tinysrgb&w=400" alt="GameTech Storm Elite gaming phone">
+                                <span class="product-card__badge product-card__badge--bestseller">Best Seller</span>
+                            </div>
+                            <div class="product-card__content">
+                                <h4 class="product-card__title">GameTech Storm Elite</h4>
+                                <p class="product-card__price">$799</p>
+                                <button class="btn btn--card" type="button">Add to Cart</button>
+                            </div>
+                        </article>
+                        
+                        <article class="product-card">
+                            <div class="product-card__image">
+                                <img src="https://images.pexels.com/photos/1618999/pexels-photo-1618999.jpeg?auto=compress&cs=tinysrgb&w=400" alt="GameTech Razor Edge gaming phone">
+                            </div>
+                            <div class="product-card__content">
+                                <h4 class="product-card__title">GameTech Razor Edge</h4>
+                                <p class="product-card__price">$649</p>
+                                <button class="btn btn--card" type="button">Add to Cart</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                
+                <!-- Gaming Laptops -->
+                <div class="products__category">
+                    <h3 class="products__category-title">Gaming Laptops</h3>
+                    <div class="products__grid">
+                        <article class="product-card">
+                            <div class="product-card__image">
+                                <img src="https://images.pexels.com/photos/1029757/pexels-photo-1029757.jpeg?auto=compress&cs=tinysrgb&w=400" alt="GameTech Titan X laptop">
+                                <span class="product-card__badge product-card__badge--new">New</span>
+                            </div>
+                            <div class="product-card__content">
+                                <h4 class="product-card__title">GameTech Titan X</h4>
+                                <p class="product-card__price">$2,999</p>
+                                <button class="btn btn--card" type="button">Add to Cart</button>
+                            </div>
+                        </article>
+                        
+                        <article class="product-card">
+                            <div class="product-card__image">
+                                <img src="https://images.pexels.com/photos/1229861/pexels-photo-1229861.jpeg?auto=compress&cs=tinysrgb&w=400" alt="GameTech Predator Pro laptop">
+                                <span class="product-card__badge product-card__badge--hot">Hot</span>
+                            </div>
+                            <div class="product-card__content">
+                                <h4 class="product-card__title">GameTech Predator Pro</h4>
+                                <p class="product-card__price">$2,299</p>
+                                <button class="btn btn--card" type="button">Add to Cart</button>
+                            </div>
+                        </article>
+                        
+                        <article class="product-card">
+                            <div class="product-card__image">
+                                <img src="https://images.pexels.com/photos/7974/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=400" alt="GameTech Shadow Beast laptop">
+                                <span class="product-card__badge product-card__badge--bestseller">Best Seller</span>
+                            </div>
+                            <div class="product-card__content">
+                                <h4 class="product-card__title">GameTech Shadow Beast</h4>
+                                <p class="product-card__price">$1,799</p>
+                                <button class="btn btn--card" type="button">Add to Cart</button>
+                            </div>
+                        </article>
+                        
+                        <article class="product-card">
+                            <div class="product-card__image">
+                                <img src="https://images.pexels.com/photos/18105/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=400" alt="GameTech Nexus Core laptop">
+                            </div>
+                            <div class="product-card__content">
+                                <h4 class="product-card__title">GameTech Nexus Core</h4>
+                                <p class="product-card__price">$1,299</p>
+                                <button class="btn btn--card" type="button">Add to Cart</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Specs & Features Section -->
+        <section id="specs" class="specs" aria-labelledby="specs-title">
+            <div class="container">
+                <h2 id="specs-title" class="section__title">Cutting-Edge Technology</h2>
+                
+                <div class="feature">
+                    <div class="feature__content feature__content--left">
+                        <div class="feature__icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <div class="feature__text">
+                            <h3 class="feature__title">Overclocked CPU</h3>
+                            <p class="feature__description">Experience unprecedented performance with our custom overclocked processors designed for extreme gaming scenarios.</p>
+                        </div>
+                    </div>
+                    <div class="feature__image">
+                        <img src="https://images.pexels.com/photos/2582937/pexels-photo-2582937.jpeg?auto=compress&cs=tinysrgb&w=600" alt="High-performance CPU processor">
+                    </div>
+                </div>
+                
+                <div class="feature feature--reverse">
+                    <div class="feature__image">
+                        <img src="https://images.pexels.com/photos/1714208/pexels-photo-1714208.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Advanced cooling system">
+                    </div>
+                    <div class="feature__content feature__content--right">
+                        <div class="feature__icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.66 11.2C17.43 10.9 17.15 10.64 16.89 10.38C16.22 9.78 15.46 9.35 14.82 8.72C13.33 7.26 13 4.85 13.95 3C13.3 3.09 12.66 3.16 12 3.16C11.34 3.16 10.7 3.09 10.05 3C11 4.85 10.67 7.26 9.18 8.72C8.54 9.35 7.78 9.78 7.11 10.38C6.85 10.64 6.57 10.9 6.34 11.2C6.21 11.37 6.1 11.55 6.02 11.73C5.98 11.82 5.96 11.9 5.95 12H18.05C18.04 11.9 18.02 11.82 17.98 11.73C17.9 11.55 17.79 11.37 17.66 11.2M17.75 13H6.25L6.37 13.41C6.51 13.86 6.69 14.31 6.91 14.74C7.44 15.77 8.21 16.64 9.05 17.34C10.68 18.68 12.81 19.5 15.11 19.65C15.41 19.61 15.7 19.56 16 19.5C18.3 19.35 20.43 18.53 22.06 17.19C22.9 16.49 23.67 15.62 24.2 14.59C24.42 14.16 24.6 13.71 24.74 13.26L24.86 12.85H17.75V13Z"/>
+                            </svg>
+                        </div>
+                        <div class="feature__text">
+                            <h3 class="feature__title">Liquid-Cooling Chassis</h3>
+                            <p class="feature__description">Advanced liquid cooling technology keeps your device at optimal temperatures even during intense gaming marathons.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature__content feature__content--left">
+                        <div class="feature__icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M21 3H3c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM21 19.01H3V4.99h18v14.02zM8 16h2.5l1.5 1.5 1.5-1.5H16v-2.5l1.5-1.5L16 10V7.5l-1.5-1.5L13 7.5V10l-1.5 1.5L13 13v2.5l-1.5 1.5z"/>
+                            </svg>
+                        </div>
+                        <div class="feature__text">
+                            <h3 class="feature__title">144Hz AMOLED Display</h3>
+                            <p class="feature__description">Immerse yourself in stunning visuals with our ultra-smooth 144Hz AMOLED displays featuring true blacks and vibrant colors.</p>
+                        </div>
+                    </div>
+                    <div class="feature__image">
+                        <img src="https://images.pexels.com/photos/114820/pexels-photo-114820.jpeg?auto=compress&cs=tinysrgb&w=600" alt="High-refresh rate display">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Reviews Section -->
+        <section id="reviews" class="reviews" aria-labelledby="reviews-title">
+            <div class="container">
+                <h2 id="reviews-title" class="section__title">What Gamers Say</h2>
+                
+                <div class="carousel">
+                    <!-- Carousel Controls -->
+                    <input type="radio" name="carousel" id="slide1" class="carousel__control" checked aria-label="View first review">
+                    <input type="radio" name="carousel" id="slide2" class="carousel__control" aria-label="View second review">
+                    <input type="radio" name="carousel" id="slide3" class="carousel__control" aria-label="View third review">
+                    
+                    <!-- Carousel Content -->
+                    <div class="carousel__container">
+                        <div class="carousel__slides">
+                            <div class="review-card">
+                                <div class="review-card__stars" aria-label="5 out of 5 stars">
+                                    <span>★★★★★</span>
+                                </div>
+                                <blockquote class="review-card__quote">
+                                    "The GameTech Phoenix Pro completely transformed my mobile gaming experience. The performance is incredible and the display is absolutely stunning!"
+                                </blockquote>
+                                <cite class="review-card__author">- Alex Chen, Pro Gamer</cite>
+                            </div>
+                            
+                            <div class="review-card">
+                                <div class="review-card__stars" aria-label="5 out of 5 stars">
+                                    <span>★★★★★</span>
+                                </div>
+                                <blockquote class="review-card__quote">
+                                    "I've never owned a laptop this powerful. The Titan X handles everything I throw at it with ease. Worth every penny!"
+                                </blockquote>
+                                <cite class="review-card__author">- Sarah Rodriguez, Content Creator</cite>
+                            </div>
+                            
+                            <div class="review-card">
+                                <div class="review-card__stars" aria-label="5 out of 5 stars">
+                                    <span>★★★★★</span>
+                                </div>
+                                <blockquote class="review-card__quote">
+                                    "The cooling system is amazing. Even after hours of intense gaming, my device stays cool. GameTech really knows what gamers need."
+                                </blockquote>
+                                <cite class="review-card__author">- Marcus Johnson, Esports Athlete</cite>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Carousel Navigation -->
+                    <div class="carousel__nav">
+                        <label for="slide1" class="carousel__dot" aria-label="Go to slide 1"></label>
+                        <label for="slide2" class="carousel__dot" aria-label="Go to slide 2"></label>
+                        <label for="slide3" class="carousel__dot" aria-label="Go to slide 3"></label>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Call-to-Action Banner -->
+        <section class="cta" aria-labelledby="cta-title">
+            <div class="container">
+                <h2 id="cta-title" class="cta__title">Ready to Dominate?</h2>
+                <p class="cta__subtitle">Join thousands of gamers who've already upgraded their setup</p>
+                <a href="#products" class="btn btn--cta">Shop Now</a>
+            </div>
+        </section>
+        
+        <!-- Contact & Newsletter Section -->
+        <section id="contact" class="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title" class="section__title">Get In Touch</h2>
+                
+                <div class="contact__grid">
+                    <!-- Contact Form -->
+                    <div class="contact__form-container">
+                        <h3 class="contact__subtitle">Contact Us</h3>
+                        <form class="contact__form" action="#" method="post">
+                            <div class="form__group">
+                                <label for="name" class="form__label">Name</label>
+                                <input type="text" id="name" name="name" class="form__input" required aria-describedby="name-help">
+                                <small id="name-help" class="form__help">Please enter your full name</small>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="email" class="form__label">Email</label>
+                                <input type="email" id="email" name="email" class="form__input" required aria-describedby="email-help">
+                                <small id="email-help" class="form__help">We'll never share your email</small>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="message" class="form__label">Message</label>
+                                <textarea id="message" name="message" class="form__textarea" rows="5" required aria-describedby="message-help"></textarea>
+                                <small id="message-help" class="form__help">Tell us how we can help you</small>
+                            </div>
+                            
+                            <button type="submit" class="btn btn--form">Send Message</button>
+                        </form>
+                    </div>
+                    
+                    <!-- Newsletter -->
+                    <div class="newsletter">
+                        <h3 class="newsletter__title">Stay Updated</h3>
+                        <p class="newsletter__description">Get the latest gaming tech news and exclusive offers delivered to your inbox.</p>
+                        
+                        <form class="newsletter__form" action="#" method="post">
+                            <div class="form__group">
+                                <label for="newsletter-email" class="form__label">Email Address</label>
+                                <input type="email" id="newsletter-email" name="newsletter-email" class="form__input" required placeholder="your@email.com">
+                            </div>
+                            <button type="submit" class="btn btn--newsletter">Subscribe</button>
+                        </form>
+                        
+                        <div class="newsletter__benefits">
+                            <h4 class="newsletter__benefits-title">You'll receive:</h4>
+                            <ul class="newsletter__benefits-list">
+                                <li>Exclusive product launches</li>
+                                <li>Gaming tips and tricks</li>
+                                <li>Special discounts</li>
+                                <li>Tech reviews and insights</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <!-- Products Column -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Products</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Gaming Phones</a></li>
+                        <li><a href="#" class="footer__link">Gaming Laptops</a></li>
+                        <li><a href="#" class="footer__link">Accessories</a></li>
+                        <li><a href="#" class="footer__link">Refurbished</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Company Column -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Company</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">About Us</a></li>
+                        <li><a href="#" class="footer__link">Careers</a></li>
+                        <li><a href="#" class="footer__link">Press</a></li>
+                        <li><a href="#" class="footer__link">Investors</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Support Column -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Support</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Help Center</a></li>
+                        <li><a href="#" class="footer__link">Warranty</a></li>
+                        <li><a href="#" class="footer__link">Shipping</a></li>
+                        <li><a href="#" class="footer__link">Returns</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Social Column -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Connect</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Twitter</a></li>
+                        <li><a href="#" class="footer__link">Discord</a></li>
+                        <li><a href="#" class="footer__link">YouTube</a></li>
+                        <li><a href="#" class="footer__link">Twitch</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2025 GameTech Pro. All rights reserved.</p>
+                <div class="footer__legal">
+                    <a href="#" class="footer__legal-link">Privacy Policy</a>
+                    <a href="#" class="footer__legal-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
